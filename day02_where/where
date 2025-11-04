@@ -1,0 +1,14 @@
+-- day 2
+-- practice questions 
+select * from patients
+where age > 60 ;
+
+select * from staff 
+where service='emergency';
+
+select week from services_weekly 
+where patients_request>100;
+
+-- daily challenge
+select patient_id , name , age , satisfaction as satisfaction_Score from patients
+where satisfaction <70 and service='surgery' ;
